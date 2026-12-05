@@ -1,0 +1,1 @@
+Đặt file mssql-jdbc-xx.x.x.jreXX.jar vào thư mục này, rồi chuột phải file jar trong Eclipse -> Build Path -> Add to Build Path.
